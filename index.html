@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Имя Бренд</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+            --accent-color: #555555;
+            --border-color: #e0e0e0;
+        }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            text-transform: uppercase;
+        }
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 5rem 5%;
+        }
+        section {
+            margin-bottom: 6rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            font-weight: 400;
+        }
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 2.5rem;
+        }
+        .mission {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            max-width: 600px;
+            margin-bottom: 3rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            transition: border-color 0.2s ease;
+        }
+        .card:hover {
+            border-color: var(--text-color);
+        }
+        .card h3 {
+            margin-top: 0;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        .card p {
+            color: var(--accent-color);
+            font-size: 0.95rem;
+        }
+        .price {
+            font-size: 1.2rem;
+            margin: 1.5rem 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            text-decoration: none;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background-color 0.2s ease;
+        }
+        .btn:hover {
+            background-color: var(--accent-color);
+        }
+        .blog-post {
+            margin-bottom: 2.5rem;
+        }
+        .blog-post time {
+            font-size: 0.8rem;
+            color: var(--accent-color);
+            letter-spacing: 1px;
+        }
+        .blog-post h3 {
+            margin: 0.5rem 0;
+            font-weight: 400;
+            font-size: 1.4rem;
+        }
+        .blog-post a {
+            color: var(--text-color);
+            text-decoration: none;
+        }
+        .blog-post a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            padding: 3rem 5%;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Имя / Бренд</div>
+        <nav>
+            <a href="#shop">Продукты</a>
+            <a href="#blog">Журнал</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Суть в деталях.</h1>
+            <p class="mission">Моя задача — отсечь лишний шум и донести до вас главное. Только объективная ценность, понятная форма и реальный результат.</p>
+        </section>
+
+        <section id="shop">
+            <h2>Товары и Услуги</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Разбор объекта</h3>
+                    <p>Детальный анализ вашего запроса. Выделяем главное, отбрасываем все, что не работает.</p>
+                    <div class="price">₴ 1 500</div>
+                    <a href="#" class="btn">Заказать</a>
+                </div>
+                <div class="card">
+                    <h3>Базовый продукт</h3>
+                    <p>Предмет с четким позиционированием и очевидной пользой для повседневных задач.</p>
+                    <div class="price">₴ 3 200</div>
+                    <a href="#" class="btn">Купить</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog">
+            <h2>Журнал</h2>
+            <div class="blog-post">
+                <time>28 Февраля 2026</time>
+                <h3><a href="#">Почему важно видеть суть, а не обертку</a></h3>
+                <p>Коротко о том, как переизбыток информации мешает обывателю принимать верные решения при выборе.</p>
+            </div>
+            <div class="blog-post">
+                <time>15 Февраля 2026</time>
+                <h3><a href="#">Меньше значит больше</a></h3>
+                <p>Как строгий минимализм в подаче продукта повышает доверие и конверсию.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Имя / Бренд. | contact@domain.com</p>
+    </footer>
+
+</body>
+</html>
